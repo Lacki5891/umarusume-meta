@@ -1,9 +1,15 @@
 [
     {
-        "name": "Umarusume",
+        "name": "Umarusume (Глобал)",
         "index": "https://raw.githubusercontent.com/Lacki5891/umarusume-gl/main/index.json",
-        "short_desc": "Русификатор для Umamusume: Pretty Derby!",
+        "short_desc": "Русификатор для глобальной версии Umamusume: Pretty Derby!",
         "language": "ru",
         "region": "Global"
+    },
+    {
+        "name": "Umarusume (Япония)",
+        "index": "https://raw.githubusercontent.com/Lacki5891/umarusume-jp/main/index.json",
+        "short_desc": "Русификатор для японской версии Umamusume: Pretty Derby!",
+        "language": "ru"
     }
 ]
